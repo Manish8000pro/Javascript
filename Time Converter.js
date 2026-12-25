@@ -1,4 +1,5 @@
 // Time Converter
+// Time complexity o(1)
 function convertSeconds(totalSeconds) {
     // Your code here
     const h = Math.floor(totalSeconds / 3600);
