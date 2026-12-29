@@ -1,5 +1,6 @@
 //Grade Calculator
-// Time Complexity: O(1)
+// Time Complexity: O(1);
+// Space Complexity: O(1);
 function calculateGrade(score) {
     // Your code here
     if (score < 0 || score > 100) return 'Invalid';
