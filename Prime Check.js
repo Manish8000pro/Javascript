@@ -1,5 +1,5 @@
 //Prime Check
-
+// Time Complexity: O(sqrt(n))
 function isPrime(n) {
     // Your code here
     if (n < 2) {
