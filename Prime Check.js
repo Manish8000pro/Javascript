@@ -1,4 +1,5 @@
 //Prime Check
+
 function isPrime(n) {
     // Your code here
     if (n < 2) {
