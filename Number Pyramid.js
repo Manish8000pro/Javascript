@@ -1,5 +1,6 @@
 //Number Pyramid
 // Time Complexity: O(n^2);
+// space complexity O()
 function numberPyramid(n) {
     // Your code here
     const rows = [];
